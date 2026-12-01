@@ -1,0 +1,21 @@
+(*vehicle.lep - The Car: What it is, and how it moves *)
+
+shape Vehicle
+   mass: Number
+   speed: Number
+   position: Number
+done()
+
+(* The push of the air against the car*)
+(* Aerodynamic drag force pushing against the moving car
+   Formula : F_d = 0.5 * rho * C_d * A * v^2
+   Units   : [kg/m^3] * [1] * [m^2] * [m/s]^2 = N
+   Check   : at v = 40 m/s, F_d = 660 N (drag scales with v^2) *)
+
+make air_drag(speed)
+   ensure!
+     air_density =  1.25kg / 1m^3
+     front_area = 2.2m * 1m
+     drag_number = 0.3
+     done(0.5 * air_density * drag_number * front_area * speed * speed)
+done(true)
