@@ -1,0 +1,8 @@
+ensure!
+ mass = 1200kg
+ target = 40m / 1s
+
+done()
+show "Hello from Lepthorn, First Test Program and Project in Lepthorn"
+show "The Mass is :" mass
+show "Target is :" target

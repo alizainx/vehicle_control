@@ -1,0 +1,18 @@
+[Package]
+    name = "vehicle_control"
+    version = "0.1.0"
+
+[Target]
+    name = "vehicle_control"
+    kind = "bin"
+    source = "src/main.lep"
+
+[Test]
+    tests = "tests/"
+
+[Target_x86_64-linux-musl]
+    triple = "x86_64-linux-musl"
+    libc = "musl"
+    link = "static"
+    libraries = ["m"]
+
